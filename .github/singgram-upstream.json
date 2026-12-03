@@ -1,9 +1,9 @@
 {
   "upstream": "https://github.com/DrKLO/Telegram.git",
   "ref": "master",
-  "importedCommit": "378037ad3c81fe838d8e16fbf3af0b4b58e9f0df",
-  "importedVersion": "13.4.0",
-  "importedVersionCode": "7371",
-  "lastCheckedAt": 1796090413.077583,
-  "lastCheckedCommit": "378037ad3c81fe838d8e16fbf3af0b4b58e9f0df"
+  "importedCommit": "f816ca5b092c3c0a6dd91532685c43e1c621f4be",
+  "importedVersion": "13.4.1",
+  "importedVersionCode": "7382",
+  "lastCheckedAt": 1796282216.886236,
+  "lastCheckedCommit": "f816ca5b092c3c0a6dd91532685c43e1c621f4be"
 }
