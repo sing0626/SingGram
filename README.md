@@ -5,7 +5,7 @@ SingGram is an Android fork based on the official Telegram Android source. The p
 ## What This Fork Is
 
 - Base: official Telegram Android source from `https://github.com/DrKLO/Telegram`
-- Current imported upstream: Telegram Android `13.4.4` / version code `7407`
+- Current imported upstream: Telegram Android `13.4.6` / version code `7421`
 - Package name: `com.sing.singgram`
 - Target build: arm64 Android APK
 - License: GPL-2.0-or-later, following upstream Telegram Android
