@@ -6,7 +6,7 @@ This branch uses the official Telegram Android source as the base UI and client 
 
 - Upstream: `https://github.com/DrKLO/Telegram`
 - Imported under: `official-android/`
-- Imported upstream metadata: `4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7` / Telegram Android `13.4.6` / version code `7421`
+- Imported upstream metadata: `6121048fa20114a8a44534ffad0758a5587be63d` / Telegram Android `13.5.0` / version code `7494`
 - License: GPL-2.0 or later, as shipped by upstream.
 
 Production work should target `official-android/`.
